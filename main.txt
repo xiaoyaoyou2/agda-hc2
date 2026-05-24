@@ -1,0 +1,1 @@
+postulate SECRET : String; SECRET = "agda_default2"
